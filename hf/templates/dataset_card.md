@@ -272,7 +272,7 @@ DOI (all versions): [10.5281/zenodo.22946242](https://doi.org/10.5281/zenodo.229
 ```bibtex
 @software{riverborn2026banglastt,
   title     = {Bangla Speech-to-Text Benchmark: Hosted Bengali ASR APIs on BanSpeech},
-  author    = {Uddin, Nasim and Azad, Saiful},
+  author    = {Uddin, Md Nasim and Islam, Md Saiful},
   publisher = {Zenodo},
   year      = {2026},
   doi       = {10.5281/zenodo.22946242},
@@ -281,6 +281,11 @@ DOI (all versions): [10.5281/zenodo.22946242](https://doi.org/10.5281/zenodo.229
 ```
 
 BanSpeech: [SUST-CSE-Speech/banspeech](https://huggingface.co/datasets/SUST-CSE-Speech/banspeech), SUST CSE Speech Group, CC-BY-NC-4.0.
+
+## Authors
+
+- **Md Nasim Uddin**, Riverborn Limited
+- **Md Saiful Islam**, Riverborn Limited
 
 ## About Riverborn
 
