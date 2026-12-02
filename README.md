@@ -52,7 +52,7 @@ ElevenLabs, OpenAI and Groq (Whisper). Version 1.0, tested in **September
   - [Per-provider setup](#per-provider-setup)
 - [Add a provider](#add-a-provider)
 - [Repository layout](#repository-layout)
-- [About Riverborn](#about-riverborn)
+- [Authors](#authors) · [About Riverborn](#about-riverborn)
 - [License](#license) · [Citation](#citation)
 
 ---
@@ -721,9 +721,15 @@ generate_dashboard.py          results CSVs -> results/dashboard.html
 results/                       published v1.0 results
 ```
 
+## Authors
+
+- **Md Nasim Uddin**, Riverborn Limited
+- **Md Saiful Islam**, Riverborn Limited
+
 ## About Riverborn
 
-This benchmark was designed and run by **[Riverborn Limited](https://riverborn.com)**,
+This benchmark was designed and run by Md Nasim Uddin and Md Saiful Islam at
+**[Riverborn Limited](https://riverborn.com)**,
 an AI solutions company based in Dhaka, Bangladesh that builds AI systems for
 clients worldwide. We build voice AI products, and we ran this benchmark to
 find out which speech-to-text API actually works for Bangla.
@@ -769,7 +775,7 @@ DOI (all versions): [10.5281/zenodo.22946242](https://doi.org/10.5281/zenodo.229
 ```bibtex
 @software{riverborn2026banglastt,
   title     = {Bangla Speech-to-Text Benchmark: Hosted Bengali ASR APIs on BanSpeech},
-  author    = {Uddin, Nasim and Azad, Saiful},
+  author    = {Uddin, Md Nasim and Islam, Md Saiful},
   publisher = {Zenodo},
   year      = {2026},
   doi       = {10.5281/zenodo.22946242},

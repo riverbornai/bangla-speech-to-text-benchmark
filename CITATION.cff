@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this benchmark, please cite it as below, and also cite the BanSpeech dataset."
 title: "Bangla Speech-to-Text Benchmark: Hosted Bengali ASR APIs on BanSpeech"
-version: 1.0.1
-date-released: 2026-10-14
+version: 1.0.2
+date-released: 2026-12-02
 doi: 10.5281/zenodo.22946242
 license: MIT
 repository-code: "https://github.com/riverbornai/bangla-speech-to-text-benchmark"
@@ -19,10 +19,10 @@ keywords:
   - benchmark
 authors:
   - family-names: Uddin
-    given-names: Nasim
+    given-names: Md Nasim
     affiliation: Riverborn Limited
-  - family-names: Azad
-    given-names: Saiful
+  - family-names: Islam
+    given-names: Md Saiful
     affiliation: Riverborn Limited
 references:
   - type: dataset
